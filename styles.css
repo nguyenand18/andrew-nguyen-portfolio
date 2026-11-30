@@ -152,6 +152,10 @@ h3{line-height:1.2}
 .featured .tags span,.dark .tags span{background:#ffffff17;color:#e4eaf0}
 .p-footer{margin-top:auto;border-top:1px solid #cac7bf;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:12px;position:relative;z-index:1}
 .featured .p-footer,.dark .p-footer{border-color:#ffffff3a}
+.cite-trigger{cursor:help;border-bottom:1px dotted currentColor;outline-offset:3px}
+.cite-tooltip{position:fixed;z-index:300;max-width:270px;background:var(--n);color:#fff;border:1px solid var(--g);padding:11px 13px;font:500 12.5px/1.55 var(--ss);box-shadow:0 14px 34px -12px #000c;opacity:0;transform:translateY(4px);pointer-events:none;transition:opacity .15s ease,transform .15s ease}
+.cite-tooltip.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.cite-tooltip a{color:var(--g2);font-weight:700;display:inline-block;margin-top:7px;border-bottom:1px solid var(--g2);font-size:11.5px}
 .ecg-compare{position:relative;z-index:1;background:#15263c;border:1px solid #ffffff22;padding:14px 16px;margin:0 0 20px}
 .ecg-compare-label{font:500 11px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--g2);margin:0 0 10px}
 .ecg-compare-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}

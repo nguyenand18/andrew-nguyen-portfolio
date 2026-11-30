@@ -160,6 +160,63 @@
     wrap.addEventListener('mouseleave', () => { portrait.style.transform = 'rotateY(0) rotateX(0)'; });
   }
 
+  /* Citation tooltips: hover or focus any cited stat to see where the
+     number comes from, with a link to the full evidence. One shared
+     tooltip element, positioned per-trigger, keyboard- and touch-usable. */
+  const citeTriggers = document.querySelectorAll('.cite-trigger');
+  if (citeTriggers.length) {
+    const tip = document.createElement('div');
+    tip.className = 'cite-tooltip';
+    tip.setAttribute('role', 'tooltip');
+    document.body.appendChild(tip);
+    let activeTrigger = null;
+    const positionTip = (trigger) => {
+      const r = trigger.getBoundingClientRect();
+      tip.style.left = '0px';
+      tip.style.top = '0px';
+      const tw = tip.offsetWidth, th = tip.offsetHeight;
+      let left = r.left + r.width / 2 - tw / 2;
+      left = Math.max(12, Math.min(left, window.innerWidth - tw - 12));
+      let top = r.top - th - 10;
+      if (top < 8) top = r.bottom + 10;
+      tip.style.left = left + 'px';
+      tip.style.top = top + 'px';
+    };
+    const openTip = (trigger) => {
+      const text = trigger.getAttribute('data-cite') || '';
+      const link = trigger.getAttribute('data-cite-link');
+      tip.innerHTML = '';
+      tip.appendChild(document.createTextNode(text));
+      if (link) {
+        const a = document.createElement('a');
+        a.href = link;
+        a.textContent = 'See the evidence ↗';
+        tip.appendChild(document.createElement('br'));
+        tip.appendChild(a);
+      }
+      activeTrigger = trigger;
+      positionTip(trigger);
+      tip.classList.add('show');
+    };
+    const closeTip = () => { tip.classList.remove('show'); activeTrigger = null; };
+    let closeTimer = null;
+    const scheduleClose = () => { closeTimer = setTimeout(closeTip, 180); };
+    const cancelClose = () => { if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; } };
+    citeTriggers.forEach(trigger => {
+      trigger.addEventListener('mouseenter', () => { cancelClose(); openTip(trigger); });
+      trigger.addEventListener('mouseleave', scheduleClose);
+      trigger.addEventListener('focus', () => { cancelClose(); openTip(trigger); });
+      trigger.addEventListener('blur', scheduleClose);
+      trigger.addEventListener('click', (e) => {
+        if (activeTrigger === trigger) { closeTip(); } else { e.preventDefault(); openTip(trigger); }
+      });
+    });
+    tip.addEventListener('mouseenter', cancelClose);
+    tip.addEventListener('mouseleave', scheduleClose);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeTip(); });
+    window.addEventListener('scroll', () => { if (activeTrigger) positionTip(activeTrigger); }, { passive: true });
+  }
+
   /* ECG card: switch between the three real reported evaluation scores
      (official combined, clinical-to-watch holdout, clinical-to-clinical
      holdout) -- all taken directly from docs/ecg-ai-buildathon.md. */
