@@ -73,8 +73,8 @@ h3{line-height:1.2}
 
 /* ===== Hero ===== */
 .hero{background:
-  linear-gradient(128deg,#1c3049 0 38%,transparent 38.4%),
-  linear-gradient(-62deg,#152538 0 22%,transparent 22.4%),
+  linear-gradient(128deg,#1c3049 0 38%,transparent 38%),
+  linear-gradient(-62deg,#152538 0 22%,transparent 22%),
   var(--n);
   color:#fff;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:8%;align-items:center;min-height:660px;padding:80px 0 94px}
