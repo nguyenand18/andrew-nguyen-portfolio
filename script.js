@@ -25,12 +25,31 @@
   const yearEl = document.querySelector('#year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* Intro video (HLS) */
+  /* Intro video (HLS) — loads the ~600KB hls.js library only when the
+     video scrolls near view, and only in browsers without native HLS. */
   const video = document.querySelector('#intro-video');
   if (video) {
     const src = 'assets/video/andrew-introduction.m3u8';
-    if (video.canPlayType('application/vnd.apple.mpegurl')) video.src = src;
-    else if (window.Hls && Hls.isSupported()) {
+    if (video.canPlayType('application/vnd.apple.mpegurl')) {
+      video.src = src;
+    } else if ('IntersectionObserver' in window) {
+      const loadHls = () => {
+        const s = document.createElement('script');
+        s.src = 'assets/vendor/hls-1.7.0.min.js';
+        s.onload = () => {
+          if (window.Hls && Hls.isSupported()) {
+            const hls = new Hls();
+            hls.loadSource(src);
+            hls.attachMedia(video);
+          }
+        };
+        document.body.appendChild(s);
+      };
+      const vIo = new IntersectionObserver((entries) => {
+        if (entries.some(e => e.isIntersecting)) { loadHls(); vIo.disconnect(); }
+      }, { rootMargin: '600px 0px' });
+      vIo.observe(video);
+    } else if (window.Hls && Hls.isSupported()) {
       const hls = new Hls();
       hls.loadSource(src);
       hls.attachMedia(video);
