@@ -5,15 +5,20 @@
   /* Mobile menu */
   const menuBtn = document.querySelector('#menu');
   const nav = document.querySelector('#nav');
+  const navBackdrop = document.querySelector('#navBackdrop');
+  const closeMenu = () => {
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    if (navBackdrop) navBackdrop.classList.remove('show');
+  };
   if (menuBtn && nav) {
     menuBtn.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', String(open));
+      if (navBackdrop) navBackdrop.classList.toggle('show', open);
     });
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-      nav.classList.remove('open');
-      menuBtn.setAttribute('aria-expanded', 'false');
-    }));
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+    if (navBackdrop) navBackdrop.addEventListener('click', closeMenu);
   }
 
   /* Footer year */

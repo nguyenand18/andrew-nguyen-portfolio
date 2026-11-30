@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrew-nguyen-portfolio-vercel-1.vercel.app/sitemap.xml

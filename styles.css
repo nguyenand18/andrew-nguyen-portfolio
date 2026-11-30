@@ -274,7 +274,9 @@ footer a{color:var(--g2)}
   .header.scrolled{height:58px}
   .hamburger{display:flex;flex-direction:column;justify-content:center;gap:5px;background:transparent;border:1px solid #ffffff70;padding:0;width:44px;height:44px;cursor:pointer}
   .hamburger i{height:2px;background:white;width:100%;transition:transform .25s ease,opacity .25s ease}
-  .nav{display:none;position:absolute;left:0;right:0;top:66px;background:var(--n);padding:14px 22px;flex-direction:column;align-items:stretch;gap:2px}
+  .nav{display:none;position:absolute;left:0;right:0;top:66px;background:var(--n);padding:14px 22px;flex-direction:column;align-items:stretch;gap:2px;z-index:2}
+  .nav-backdrop{display:none;position:fixed;left:0;right:0;top:66px;bottom:0;background:#05090fb3;z-index:1}
+  .nav-backdrop.show{display:block}
   .nav.open{display:flex}
   .hero-grid{grid-template-columns:1fr;gap:55px;padding:72px 0 78px}
   .hero h1{font-size:clamp(2.6rem,9vw,4rem)}
