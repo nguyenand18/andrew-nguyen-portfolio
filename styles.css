@@ -166,7 +166,7 @@ h3{line-height:1.2}
 .ecg-compare-readout strong{font:600 32px var(--sf);color:var(--g2);font-variant-numeric:tabular-nums;line-height:1}
 .ecg-compare-readout span{font-size:12px;color:#aeb9c2;line-height:1.5}
 .fraud-sim{position:relative;z-index:1;background:#f7f3ea;border:1px solid var(--line);padding:16px 18px;margin:4px 0 20px}
-.fraud-sim-label{font:500 11px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin:0 0 12px}
+.fraud-sim-label{font:500 12px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin:0 0 12px}
 .fraud-sim-readout{display:flex;gap:26px;margin-bottom:12px}
 .fraud-sim-readout strong{display:block;font:600 26px var(--sf);color:var(--n);font-variant-numeric:tabular-nums;line-height:1}
 .fraud-sim-readout span{font-size:11px;color:#4f5c66;font-family:var(--sm)}
@@ -417,6 +417,23 @@ footer a{color:var(--g2)}
 .review-card{background:#fffdf8;border:1px solid var(--line);border-top:3px solid var(--g);padding:20px}
 .review-card h4{font:600 15px var(--ss);color:var(--ink);margin:0 0 10px}
 .review-card p{font-size:12.5px;color:#53626d;line-height:1.7;margin:0}
+
+/* ===== Work-card teasers: small interactive bits for Toyota (light) and Allegacy (dark) ===== */
+.toyota-sim{position:relative;z-index:1;background:#f7f3ea;border:1px solid var(--line);padding:16px 18px;margin:4px 0 20px}
+.toyota-phase-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.toyota-phase{width:30px;height:30px;border-radius:50%;border:1.5px solid #d9cdb8;background:#fff;color:#6b6459;font:600 13px var(--sf);cursor:pointer;transition:border-color .2s ease,color .2s ease,background .2s ease,transform .2s ease}
+.toyota-phase:hover{transform:translateY(-1px);border-color:var(--g)}
+.toyota-phase.done{border-color:var(--g);color:var(--gd)}
+.toyota-phase.selected{background:var(--g);border-color:var(--g);color:#1c2939}
+
+.allegacy-sim{position:relative;z-index:1;margin:4px 0 18px}
+.allegacy-sim-label{color:var(--g2)}
+.allegacy-cat-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.allegacy-cat-readout{list-style:none;margin:0 0 10px;padding:0}
+.allegacy-cat-readout li{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#dfe4e8;padding:6px 0;border-bottom:1px dashed #ffffff22}
+.allegacy-cat-readout li:last-child{border-bottom:0}
+.allegacy-cat-readout li span{font:600 14px var(--sf);color:#8a97a6}
+.allegacy-cat-note{font-size:12px;font-style:italic;color:#aeb8c0;margin-top:2px}
 
 @media(max-width:720px){
   .method-diagram{grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}

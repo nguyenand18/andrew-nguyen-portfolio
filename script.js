@@ -260,6 +260,54 @@
     update();
   }
 
+  /* Toyota card: step through the six-stage analytical methodology and see
+     each phase's real status/description, taken directly from the case
+     study page (docs/toyota-battery-quality.md). */
+  const toyotaPhases = document.querySelectorAll('.toyota-phase');
+  if (toyotaPhases.length) {
+    const toyotaNameEl = document.querySelector('#toyotaPhaseName');
+    const toyotaStatusEl = document.querySelector('#toyotaPhaseStatus');
+    const toyotaDescEl = document.querySelector('#toyotaPhaseDesc');
+    toyotaPhases.forEach(btn => {
+      btn.addEventListener('click', () => {
+        toyotaPhases.forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        toyotaNameEl.textContent = btn.getAttribute('data-name');
+        toyotaStatusEl.textContent = btn.getAttribute('data-status');
+        toyotaDescEl.textContent = btn.getAttribute('data-desc');
+      });
+    });
+  }
+
+  /* Allegacy card: browse the proposed KPI scorecard's five categories.
+     Metric names match the illustrative scorecard on the case study page
+     exactly -- every value is a placeholder ("--"), never a real number. */
+  const allegacyCats = {
+    awareness: ['Campaign reach', 'Sponsorship visibility', 'Social impressions'],
+    engagement: ['Event attendance', 'Activation participation', 'Survey response rate'],
+    growth: ['New member referrals', 'Onboarding completions', 'Repeat engagement'],
+    satisfaction: ['Stakeholder sentiment', 'Net promoter signal', 'Complaint rate'],
+    health: ['Renewal confidence', 'Leadership alignment', 'Partnership longevity'],
+  };
+  const allegacyTabs = document.querySelectorAll('.allegacy-cat-tabs .ecg-tab');
+  const allegacyList = document.querySelector('#allegacyCatList');
+  if (allegacyTabs.length && allegacyList) {
+    allegacyTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        allegacyTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        allegacyList.innerHTML = '';
+        (allegacyCats[tab.getAttribute('data-cat')] || []).forEach(label => {
+          const li = document.createElement('li');
+          const span = document.createElement('span');
+          span.textContent = '—';
+          li.append(label, span);
+          allegacyList.appendChild(li);
+        });
+      });
+    });
+  }
+
   /* Skill chips: click a tool/skill to highlight which project cards and
      in-progress teasers actually use it. Mapping is hand-picked from each
      card's real tags/copy, not a fuzzy text match, so it stays accurate. */
