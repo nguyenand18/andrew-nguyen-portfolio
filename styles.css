@@ -205,6 +205,15 @@ h3{line-height:1.2}
 .skill-stack h3{font:600 21px var(--sf);color:var(--g2);margin:0 0 8px;display:flex;align-items:center;gap:10px}
 .skill-stack h3 svg{width:20px;height:20px;flex:none;stroke:var(--g2);stroke-width:1.6;fill:none}
 .skill-stack p{color:#c6d1da;font-size:14px;margin:0;font-family:var(--sm);letter-spacing:.01em}
+.skill-chip{background:none;border:0;padding:2px 1px;margin:-2px -1px;color:inherit;font:inherit;cursor:pointer;border-bottom:1px solid transparent;transition:color .2s ease,border-color .2s ease}
+.skill-chip:hover{color:var(--g2);border-color:#e8c88e88}
+.skill-chip.active{color:var(--g2);border-color:var(--g2);font-weight:700}
+.skill-filter-status{margin:28px auto 0;color:#dfe4e8;font:500 13px var(--ss)}
+.skill-filter-status a{color:var(--g2);font-weight:700;border-bottom:1px solid var(--g2)}
+.skill-filter-status .skill-none{color:#9aa7b4;font-style:italic}
+.project.skill-highlight,.more-grid article.skill-highlight{outline:2px solid var(--g);outline-offset:-2px}
+.project.skill-dim,.more-grid article.skill-dim{opacity:.35;transition:opacity .3s ease}
+.project,.more-grid article{transition:opacity .3s ease}
 
 /* ===== Education ===== */
 .education-stack article{padding:18px 0;border-bottom:1px solid #cfc5b7}

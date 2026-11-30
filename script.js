@@ -185,4 +185,64 @@
     fraudSlider.addEventListener('input', update);
     update();
   }
+
+  /* Skill chips: click a tool/skill to highlight which project cards and
+     in-progress teasers actually use it. Mapping is hand-picked from each
+     card's real tags/copy, not a fuzzy text match, so it stays accurate. */
+  const skillMap = {
+    'Python': [['01', 'ECG AI']],
+    'SQL': [['05', 'Bank lending analysis']],
+    'R': [],
+    'Excel': [['06', 'Decision modeling']],
+    'Regression': [['07', 'Statistical thinking']],
+    'Classification': [['03', 'Fraud analytics']],
+    'Model Validation': [['01', 'ECG AI']],
+    'Feature Engineering': [['03', 'Fraud analytics']],
+    'scikit-learn': [],
+    'XGBoost': [['03', 'Fraud analytics']],
+    'Deep Learning Evaluation': [['01', 'ECG AI']],
+    'Cross-Validation': [],
+    'Ensembles': [['01', 'ECG AI']],
+    'Git/GitHub': [['01', 'ECG AI']],
+    'KPIs': [['04', 'Allegacy strategy']],
+    'Decision Modeling': [['03', 'Fraud analytics'], ['06', 'Decision modeling']],
+    'Optimization': [['06', 'Decision modeling']],
+    'Stakeholder Discovery': [['02', 'Toyota practicum'], ['04', 'Allegacy strategy']],
+    'Data Storytelling': [['04', 'Allegacy strategy']],
+    'Presentation': [],
+  };
+  const skillChips = document.querySelectorAll('.skill-chip');
+  const statusEl = document.querySelector('#skillFilterStatus');
+  const allTargets = document.querySelectorAll('.project[data-num], .more-grid article[data-num]');
+  if (skillChips.length && statusEl && allTargets.length) {
+    const defaultStatus = statusEl.textContent;
+    let activeChip = null;
+    const clearFilter = () => {
+      allTargets.forEach(el => el.classList.remove('skill-highlight', 'skill-dim'));
+      skillChips.forEach(c => c.classList.remove('active'));
+      statusEl.innerHTML = defaultStatus;
+      activeChip = null;
+    };
+    skillChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        if (activeChip === chip) { clearFilter(); return; }
+        skillChips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        activeChip = chip;
+        const matches = skillMap[chip.textContent.trim()] || [];
+        const matchNums = new Set(matches.map(m => m[0]));
+        allTargets.forEach(el => {
+          const num = el.getAttribute('data-num');
+          el.classList.toggle('skill-highlight', matchNums.has(num));
+          el.classList.toggle('skill-dim', !matchNums.has(num));
+        });
+        if (matches.length) {
+          const names = matches.map(m => m[1]).join(' · ');
+          statusEl.innerHTML = `Used in: <strong>${names}</strong> — <a href="#work">view in work ↓</a>`;
+        } else {
+          statusEl.innerHTML = '<span class="skill-none">Not yet tied to a specific project below.</span>';
+        }
+      });
+    });
+  }
 })();
