@@ -1,1 +1,268 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1824"><meta name="description" content="Project methods, outcomes, team contributions, and limitations behind Andrew Nguyen's analytics case studies."><meta property="og:title" content="Project Evidence | Andrew Nguyen"><meta property="og:description" content="Project methods, outcomes, team contributions, and limitations behind Andrew Nguyen's analytics case studies."><meta property="og:image" content="assets/social-preview.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/social-preview.jpg"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://andrew-nguyen-portfolio-vercel-1.vercel.app/project-evidence.html"><title>Project Evidence | Andrew Nguyen</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=20261202f"><script defer src="script.js?v=20261202f"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div><header class="header"><div class="wrap header-in"><a class="brand" href="index.html"><b>AN</b>Andrew Nguyen</a><button class="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Open menu" id="menu"><i></i><i></i><i></i></button><nav id="nav" class="nav"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a><a class="nav-cta" href="resume.html">Résumé ↗</a></nav></div></header><div class="nav-backdrop" id="navBackdrop"></div><main id="main"><section class="subhero noise"><div class="wrap"><p class="label">BEHIND THE WORK</p><h1>Projects, decisions, <em>and evidence.</em></h1><p>What we asked, how we approached it, what I contributed, and what the results can actually support.</p><a class="text-link" href="index.html#work">← Back to projects</a></div></section><div class="wrap cases"><article class="case" id="ecg" data-reveal><p class="label">01 / FIRST-PLACE MODEL EVALUATION</p><h2>Same Heart. Different Device.</h2><p class="case-intro">ECG AI Build-A-Thon · October 2026 · Team project</p><div class="facts"><span>1st place overall</span><span>0.97 official combined AUC</span><span>0.9895 local cross-device holdout AUROC</span></div><div class="case-grid"><div><h3>Question</h3><p>Can two short Lead I ECG recordings from different devices be ranked by whether they come from the same person?</p><h3>Approach</h3><p>Our team used three Siamese 1D ResNet encoders and averaged similarity scores. Patient-disjoint evaluation helped protect against leakage.</p></div><div><h3>My role</h3><p>I contributed independent evaluation, checkpoint auditing, ensemble-weight and recording-length experiments, reproducibility checks, and documentation. Other teammates led model training and data ingestion.</p><h3>Limits and interpretation</h3><p>The 0.97 score is the official competition result; 0.9895 is a different local clinical-to-Apple-Watch holdout result. This is not a medical diagnostic or verified identity system.</p></div></div><a class="text-link" href="https://github.com/nguyenand18/andrew-nguyen-portfolio/blob/main/docs/ecg-ai-buildathon.md" target="_blank" rel="noopener noreferrer">Read project methods and limitations ↗</a></article><article class="case" id="toyota" data-reveal><p class="label">02 / CLIENT PRACTICUM — ONGOING</p><h2>Battery winding quality drivers.</h2><p class="case-intro">Toyota Battery Manufacturing North Carolina · Fall 2026</p><div class="case-grid"><div><h3>Question</h3><p>Which equipment settings, process parameters, and inspection measurements relate to downstream winding quality and defect risk?</p><h3>Approach</h3><p>Translate a broad manufacturing problem into an actionable research plan: business decision, defect definition, data owners, evaluation criteria, and monitoring trade-offs.</p></div><div><h3>My role</h3><p>I serve as the student team client liaison, helping coordinate discovery and clarify evidence requirements with the client.</p><h3>Limits and interpretation</h3><p>As of November 2026, the project is in discovery. No production model or measured quality improvement is claimed. Proprietary plant data are not included. This is a Wake Forest academic practicum, not Toyota employment.</p></div></div></article><article class="case" id="fraud" data-reveal><p class="label">03 / ADVANCED FRAUD MODELING</p><h2>Fraud models for real decisions.</h2><p class="case-intro">Wake Forest MSBA Analytics Challenge · Individual modeling within a team challenge · 2026</p><div class="facts"><span>190,517 applications</span><span>35 predictors</span><span>0.872 XGBoost ROC AUC</span></div><div class="case-grid"><div><h3>Question</h3><p>How can application signals help identify risk without creating an unmanageable review burden or an unfair experience for legitimate customers?</p><h3>Approach</h3><p>Explored signals including application velocity, device behavior, identity stability, and linked entities, with tree-based risk modeling and an operating-point analysis.</p></div><div><h3>My role</h3><p>I independently engineered 35 predictors from 12 data exports and built five classification pipelines on 190,517 mature, resolved applications. XGBoost achieved 0.872 ROC AUC and 0.489 average precision on a 57,192-application holdout. I also evaluated a simulated 10% review queue and helped translate modeling, campaign, and cost findings into team recommendations.</p><h3>Limits and interpretation</h3><p>A course simulation, not a production fraud model. At the evaluated scenario, 62.7% of fraud was captured at 36.5% precision; results depend on the selected threshold.</p></div></div></article><article class="case" id="allegacy" data-reveal><p class="label">04 / CLIENT STRATEGY & KPI DESIGN</p><h2>Measuring partnership value.</h2><p class="case-intro">Allegacy Federal Credit Union × Wake Forest · Fall 2026</p><div class="case-grid"><div><h3>Question</h3><p>How can a university-connected financial institution understand outreach and member relationships beyond activity counts?</p><h3>Approach</h3><p>Organized current activities, scorecard measures, growth and engagement considerations, and strategic alternatives for a stakeholder-facing decision.</p></div><div><h3>My role</h3><p>Contributed to a client-oriented measurement and recommendations framework that balances evidence with a clear story.</p><h3>Limits and interpretation</h3><p>Academic client work. Does not claim implementation, causal impact, or measured growth resulting from the recommendations.</p></div></div></article></div></main><footer><div class="wrap footer-in"><span>© <span id="year">2026</span> Andrew Nguyen · Built with curiosity</span><span>Winston-Salem, NC · <a href="project-evidence.html">Project evidence ↗</a></span></div></footer><button class="totop" aria-label="Back to top" title="Back to top">↑</button></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1824"><meta name="description" content="Project methods, outcomes, team contributions, and limitations behind Andrew Nguyen's analytics case studies."><meta property="og:title" content="Project Evidence | Andrew Nguyen"><meta property="og:description" content="Project methods, outcomes, team contributions, and limitations behind Andrew Nguyen's analytics case studies."><meta property="og:image" content="assets/social-preview.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/social-preview.jpg"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://andrew-nguyen-portfolio-vercel-1.vercel.app/project-evidence.html"><title>Project Evidence | Andrew Nguyen</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=20261202g"><script defer src="script.js?v=20261202g"></script></head><body><a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div><header class="header"><div class="wrap header-in"><a class="brand" href="index.html"><b>AN</b>Andrew Nguyen</a><button class="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Open menu" id="menu"><i></i><i></i><i></i></button><nav id="nav" class="nav"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a><a class="nav-cta" href="resume.html">Résumé ↗</a></nav></div></header><div class="nav-backdrop" id="navBackdrop"></div><main id="main"><section class="subhero noise"><div class="wrap"><p class="label">BEHIND THE WORK</p><h1>Projects, decisions, <em>and evidence.</em></h1><p>What we asked, how we approached it, what I contributed, and what the results can actually support.</p><a class="text-link" href="index.html#work">← Back to projects</a></div></section><div class="wrap cases"><article class="case" id="ecg" data-reveal><p class="label">01 / FIRST-PLACE MODEL EVALUATION</p><h2>Same Heart. Different Device.</h2><p class="case-intro">ECG AI Build-A-Thon · October 2026 · Team project</p><div class="facts"><span>1st place overall</span><span>0.97 official combined AUC</span><span>0.9895 local cross-device holdout AUROC</span></div><div class="case-grid"><div><h3>Question</h3><p>Can two short Lead I ECG recordings from different devices be ranked by whether they come from the same person?</p><h3>Approach</h3><p>Our team used three Siamese 1D ResNet encoders and averaged similarity scores. Patient-disjoint evaluation helped protect against leakage.</p></div><div><h3>My role</h3><p>I contributed independent evaluation, checkpoint auditing, ensemble-weight and recording-length experiments, reproducibility checks, and documentation. Other teammates led model training and data ingestion.</p><h3>Limits and interpretation</h3><p>The 0.97 score is the official competition result; 0.9895 is a different local clinical-to-Apple-Watch holdout result. This is not a medical diagnostic or verified identity system.</p></div></div><a class="text-link" href="https://github.com/nguyenand18/andrew-nguyen-portfolio/blob/main/docs/ecg-ai-buildathon.md" target="_blank" rel="noopener noreferrer">Read project methods and limitations ↗</a></article><article class="case case-v2" id="toyota" data-reveal>
+  <p class="label">02 / CLIENT PRACTICUM</p>
+  <h2>Predictive quality analytics in battery manufacturing.</h2>
+  <p class="case-intro">Toyota Battery Manufacturing North Carolina × Wake Forest University School of Business — graduate industry-sponsored analytics consulting practicum</p>
+  <p class="status-pill"><i></i>In progress — discovery &amp; preliminary data exploration</p>
+  <div class="facts"><span>Oct 2026 – Spring 2027</span><span>Client liaison · 5-person team</span><span>Graduate consulting practicum</span></div>
+
+  <div class="case-v2-section">
+    <h3>Business challenge</h3>
+    <p>Traditional manufacturing quality checks are often reactive, catching problems after they happen rather than anticipating them. This practicum explores whether historical manufacturing process data can help identify patterns associated with quality outcomes earlier in production, giving engineering and operations teams a way to prioritize investigations before small issues become costly ones. The aim is to connect manufacturing data to decisions stakeholders can actually act on, grounded in statistical association rather than proven causation.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>My role</h3>
+    <p>I serve as the primary client liaison for our five-person graduate analytics consulting team, sitting at the center of communication between Toyota's manufacturing stakeholders and the team.</p>
+    <div class="role-list">
+      <p>Coordinating communications between the client and the consulting team</p>
+      <p>Participating in stakeholder meetings and project discovery sessions</p>
+      <p>Helping define and refine the business problem</p>
+      <p>Identifying gaps in data availability, scope, and analytical requirements</p>
+      <p>Developing research questions for manufacturing and engineering stakeholders</p>
+      <p>Coordinating an on-site manufacturing facility visit</p>
+      <p>Participating in discussions with manufacturing subject-matter experts</p>
+      <p>Presenting project next steps during a graduate consulting presentation</p>
+      <p>Coordinating confidentiality documentation across the team</p>
+      <p>Helping translate technical manufacturing challenges into business-analytics questions</p>
+    </div>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Client discovery and research</h3>
+    <p>The engagement began with an initial client discovery meeting to understand Toyota's manufacturing environment and the decisions quality analytics could support. Ahead of meeting on-site, I researched battery manufacturing processes and quality considerations so the team could ask better questions and understand the operational context. We then coordinated and completed an on-site visit to the manufacturing facility, where I took part in direct discussions with manufacturing subject-matter experts about process variables, quality measurements, and data availability. Alongside this, I coordinated confidentiality documentation across the consulting team to responsibly manage what we could see, discuss, and eventually publish.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Analytical approach</h3>
+    <p>The proposed methodology moves in stages, starting with the business problem before any modeling begins. Later phases depend on what the data actually supports — the first two are already underway; the rest are planned.</p>
+    <div class="method-diagram">
+      <div class="method-step done"><span class="method-num">1</span><h4>Business understanding</h4><p>Manufacturing environment, stakeholder needs, the decision analytics should support.</p><span class="method-status">Underway</span></div>
+      <div class="method-step active"><span class="method-num">2</span><h4>Data understanding</h4><p>What historical data exists, what it measures, whether it's reliable enough to use.</p><span class="method-status">In progress</span></div>
+      <div class="method-step"><span class="method-num">3</span><h4>Exploratory analysis</h4><p>Distributions, trends, outliers, relationships tied to quality outcomes.</p><span class="method-status">Upcoming</span></div>
+      <div class="method-step"><span class="method-num">4</span><h4>Predictive modeling</h4><p>Interpretable baselines first, then ensembles like random forest or XGBoost.</p><span class="method-status">Upcoming</span></div>
+      <div class="method-step"><span class="method-num">5</span><h4>Model evaluation</h4><p>Judged by the business cost of a wrong prediction, not accuracy alone.</p><span class="method-status">Upcoming</span></div>
+      <div class="method-step"><span class="method-num">6</span><h4>Recommendations</h4><p>Validated findings translated into monitoring priorities for engineering.</p><span class="method-status">Upcoming</span></div>
+    </div>
+    <p class="case-v2-note">Proposed stack</p>
+    <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Jupyter Notebook</span><span>Matplotlib</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>SQL</span></div>
+    <p class="case-v2-disclaimer">Not all of these tools have been used yet — they're proposed, subject to what the final analytical approach needs.</p>
+    <p class="case-v2-note">Expected deliverables</p>
+    <div class="deliverable-list">
+      <p>Business problem definition</p>
+      <p>Stakeholder requirements</p>
+      <p>Data dictionary</p>
+      <p>Data quality assessment</p>
+      <p>Exploratory data analysis</p>
+      <p>Baseline predictive model, if feasible</p>
+      <p>Manufacturing quality-driver analysis</p>
+      <p>Model validation and interpretation</p>
+      <p>Business recommendations</p>
+      <p>Final client presentation</p>
+    </div>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Current progress</h3>
+    <p>As of November 30, 2026:</p>
+    <div class="milestone-timeline">
+      <div><span class="milestone-phase">Team &amp; framing</span><div><h4>Formed the team, framed the problem</h4><p>Established the five-person graduate consulting team and assigned responsibilities, developed an initial business problem statement, and researched battery manufacturing background.</p></div></div>
+      <div><span class="milestone-phase">Discovery</span><div><h4>Initial client discovery</h4><p>Took part in an initial client discovery meeting, identified gaps in project requirements and data availability, and developed a presentation describing the client environment, business problem, and next steps.</p></div></div>
+      <div><span class="milestone-phase">On-site research</span><div><h4>Facility visit &amp; stakeholder input</h4><p>Refined the problem statement based on discovery and stakeholder discussions, coordinated and completed an on-site manufacturing facility visit, and conducted primary research through discussions with manufacturing stakeholders.</p></div></div>
+      <div><span class="milestone-phase">Data &amp; roadmap</span><div><h4>Confidentiality, data access, next phase</h4><p>Coordinated confidentiality documentation for the consulting team, reached the initial data-acquisition stage, and developed a proposed analytical roadmap for the next phase of the project.</p></div></div>
+    </div>
+    <p class="case-v2-disclaimer">No validated predictive model, quantified quality improvement, cost savings, or final analytical results have been established yet.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Expected business value</h3>
+    <p>If successful, this work may help support:</p>
+    <div class="deliverable-list">
+      <p>Earlier identification of manufacturing quality risks</p>
+      <p>More informed engineering investigations</p>
+      <p>Reduced manufacturing waste and rework</p>
+      <p>Improved process understanding</p>
+      <p>Better prioritization of quality-monitoring efforts</p>
+      <p>More data-driven operational decision-making</p>
+    </div>
+    <p class="case-v2-disclaimer">These are anticipated benefits, not measured or achieved results.</p>
+  </div>
+
+  <div class="case-v2-section future-slot">
+    <h3>Future results</h3>
+    <p>This section will grow as the engagement progresses and findings are cleared for public, academic sharing. Planned additions include:</p>
+    <div class="deliverable-list muted">
+      <p>Approved visualizations</p>
+      <p>Validated model performance</p>
+      <p>Key analytical insights</p>
+      <p>Final business recommendations</p>
+      <p>Approved quantified impact</p>
+      <p>Final presentation information</p>
+    </div>
+  </div>
+
+  <p class="case-v2-confidentiality">This engagement is governed by a nondisclosure agreement with Toyota Battery Manufacturing North Carolina. No proprietary datasets, internal documentation, equipment specifications, or unapproved analytical results are shared here — only what's approved for public, academic use. This is a Wake Forest academic practicum, not Toyota employment.</p>
+</article><article class="case" id="fraud" data-reveal><p class="label">03 / ADVANCED FRAUD MODELING</p><h2>Fraud models for real decisions.</h2><p class="case-intro">Wake Forest MSBA Analytics Challenge · Individual modeling within a team challenge · 2026</p><div class="facts"><span>190,517 applications</span><span>35 predictors</span><span>0.872 XGBoost ROC AUC</span></div><div class="case-grid"><div><h3>Question</h3><p>How can application signals help identify risk without creating an unmanageable review burden or an unfair experience for legitimate customers?</p><h3>Approach</h3><p>Explored signals including application velocity, device behavior, identity stability, and linked entities, with tree-based risk modeling and an operating-point analysis.</p></div><div><h3>My role</h3><p>I independently engineered 35 predictors from 12 data exports and built five classification pipelines on 190,517 mature, resolved applications. XGBoost achieved 0.872 ROC AUC and 0.489 average precision on a 57,192-application holdout. I also evaluated a simulated 10% review queue and helped translate modeling, campaign, and cost findings into team recommendations.</p><h3>Limits and interpretation</h3><p>A course simulation, not a production fraud model. At the evaluated scenario, 62.7% of fraud was captured at 36.5% precision; results depend on the selected threshold.</p></div></div></article><article class="case case-v2" id="allegacy" data-reveal>
+  <p class="label">04 / CLIENT STRATEGY &amp; PARTNERSHIP MEASUREMENT</p>
+  <h2>Measuring what a university partnership is actually worth.</h2>
+  <p class="case-intro">Allegacy Federal Credit Union × Wake Forest University — strategic partnership growth &amp; performance measurement consulting engagement</p>
+  <p class="status-pill"><i></i>In progress — stakeholder discovery &amp; measurement framework development</p>
+  <div class="facts"><span>Sept 2026 – Present</span><span>Faculty advisor: Prof. Shannon McKeen</span><span>Client stakeholder: Luke Walker</span></div>
+
+  <div class="case-v2-section">
+    <h3>Business challenge</h3>
+    <p>Allegacy Federal Credit Union's relationship with Wake Forest spans sponsorships, campus presence, and member touchpoints that have grown over time without a shared way to judge which parts are actually working. The engagement centers on one question the partnership hasn't yet had a structured way to answer:</p>
+    <blockquote>What does success in this university partnership actually look like, and how would we know if we were achieving it?</blockquote>
+    <p>Rather than starting from a specific metric, the work starts from organizing what the partnership already does, surfacing where measurement is thin, and proposing a structure stakeholders could use going forward.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>My role</h3>
+    <p>I'm part of the graduate consulting team working directly with Allegacy and Wake Forest stakeholders to build this measurement framework.</p>
+    <div class="role-list">
+      <p>Participating in stakeholder discovery meetings with Allegacy and Wake Forest contacts</p>
+      <p>Mapping existing partnership touchpoints and activities</p>
+      <p>Identifying where current measurement is incomplete or missing</p>
+      <p>Researching comparable university–financial institution partnerships</p>
+      <p>Drafting a proposed partnership inventory structure</p>
+      <p>Helping design an illustrative KPI scorecard framework</p>
+      <p>Mapping a stakeholder engagement and hospitality funnel</p>
+      <p>Proposing a recurring review cadence for ongoing measurement</p>
+      <p>Synthesizing stakeholder input into strategic opportunity areas</p>
+      <p>Coordinating documentation across the consulting team</p>
+      <p>Preparing discovery materials for client-facing meetings</p>
+      <p>Helping translate relationship-management goals into measurable structure</p>
+    </div>
+    <p class="case-v2-note">Working across</p>
+    <div class="tags"><span>Stakeholder discovery</span><span>KPI design</span><span>Partnership strategy</span><span>Excel</span><span>PowerPoint</span><span>Qualitative research</span><span>Survey design</span><span>Process mapping</span><span>Marketing analytics</span><span>Financial services</span><span>Higher-ed partnerships</span><span>Consulting communication</span><span>Data governance</span><span>Presentation design</span><span>Project coordination</span></div>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Partnership ecosystem</h3>
+    <p>Early discovery focused on mapping the different ways Allegacy and Wake Forest already intersect, since no single list of this existed before the engagement.</p>
+    <div class="ecosystem-grid">
+      <div class="eco-card"><span class="eco-num">01</span><h4>Sponsorship &amp; branding</h4><p>Campus-facing sponsorship presence and visibility commitments.</p></div>
+      <div class="eco-card"><span class="eco-num">02</span><h4>Member &amp; account relationships</h4><p>Touchpoints connecting Wake Forest affiliates to Allegacy membership.</p></div>
+      <div class="eco-card"><span class="eco-num">03</span><h4>Campus presence &amp; events</h4><p>On-campus activations, tabling, and event participation.</p></div>
+      <div class="eco-card"><span class="eco-num">04</span><h4>Student &amp; alumni engagement</h4><p>Programming aimed at students and alumni audiences.</p></div>
+      <div class="eco-card"><span class="eco-num">05</span><h4>Marketing &amp; co-branded campaigns</h4><p>Joint or co-branded outreach, including "Rooted at Wake Forest."</p></div>
+      <div class="eco-card"><span class="eco-num">06</span><h4>Institutional relationship</h4><p>The direct working relationship between Allegacy and Wake Forest contacts.</p></div>
+    </div>
+    <p class="case-v2-disclaimer">This inventory reflects discovery-stage categorization, not a complete or finalized accounting of every partnership activity.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Stakeholder discovery</h3>
+    <p>Discovery has run as a series of meetings and working sessions with Allegacy and Wake Forest stakeholders to understand the partnership's history, current activities, and open questions.</p>
+    <div class="exp-list" data-reveal-group>
+      <div><time>SEP 2026</time><section><h3>Engagement kickoff <span>· Faculty advisor &amp; team formation</span></h3><p>Scoped the engagement with Prof. Shannon McKeen and formed the consulting team ahead of first client contact.</p></section></div>
+      <div><time>OCT 2</time><section><h3>Initial Allegacy discovery meeting <span>· Luke Walker</span></h3><p>First working session on the partnership's history, current activities, and what measurement already exists.</p></section></div>
+      <div><time>OCT 9</time><section><h3>Partnership inventory working session</h3><p>Mapped sponsorship, campus, and member-relationship touchpoints into a shared inventory structure.</p></section></div>
+      <div><time>OCT 14</time><section><h3>Wake Forest stakeholder check-in</h3><p>Gathered the campus-side perspective on current activations and open coordination gaps.</p></section></div>
+      <div><time>OCT 21</time><section><h3>Measurement framework review <span>· Allegacy &amp; Wake Forest</span></h3><p>Walked both stakeholder groups through an early draft of the proposed scorecard and review-cadence structure.</p></section></div>
+    </div>
+    <p class="case-v2-disclaimer">Dates reflect discovery-phase meetings as scheduled; content and findings from later sessions will be added as the engagement progresses.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Strategic opportunity areas</h3>
+    <p>Discovery surfaced several areas where the partnership could grow or be better supported, including around Allegacy's "Rooted at Wake Forest" campaign. These are directions raised in discussions, not a committed roadmap.</p>
+    <p class="case-v2-note">Activation ideas raised in discovery</p>
+    <div class="deliverable-list muted">
+      <p>Expanded campus event presence</p>
+      <p>Deeper alumni-focused outreach</p>
+      <p>Co-branded student financial-wellness programming</p>
+      <p>More structured new-member onboarding touchpoints</p>
+      <p>Clearer tracking of "Rooted at Wake Forest" campaign reach</p>
+    </div>
+    <p class="case-v2-note">Criteria for prioritizing them</p>
+    <div class="deliverable-list muted">
+      <p>Feasibility within existing staff capacity</p>
+      <p>Alignment with both institutions' goals</p>
+      <p>Measurability with available or reasonably obtainable data</p>
+      <p>Expected reach across the student and alumni base</p>
+    </div>
+    <p class="case-v2-disclaimer">These are candidate directions and evaluation criteria discussed during discovery — not approved initiatives, and not prioritized or ranked results.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Proposed measurement framework</h3>
+    <p>The core deliverable is a structure for measuring partnership health going forward, not a finished scorecard with real numbers. Three pieces make up the proposed framework:</p>
+    <p class="case-v2-note">Partnership activity inventory</p>
+    <div class="tags"><span>Sponsorship visibility</span><span>Campus events</span><span>Tabling &amp; activations</span><span>Member referrals</span><span>Student programming</span><span>Alumni programming</span><span>Co-branded marketing</span><span>Email &amp; social reach</span><span>Hospitality &amp; event attendance</span><span>Relationship touchpoints</span><span>Campaign-specific activity</span></div>
+    <p class="case-v2-note">"Voice of Wake" stakeholder input channels</p>
+    <div class="deliverable-list">
+      <p>Student survey feedback</p>
+      <p>Alumni survey feedback</p>
+      <p>Staff and faculty informal input</p>
+      <p>Event-attendee feedback</p>
+      <p>Wake Forest administrative contact input</p>
+      <p>Allegacy front-line staff observations</p>
+      <p>Social media sentiment, where available</p>
+    </div>
+    <p class="case-v2-note">Illustrative KPI scorecard</p>
+    <div class="scorecard-grid">
+      <div class="score-card"><h4>Awareness</h4><ul><li>Campaign reach<span>—</span></li><li>Sponsorship visibility<span>—</span></li><li>Social impressions<span>—</span></li></ul></div>
+      <div class="score-card"><h4>Engagement</h4><ul><li>Event attendance<span>—</span></li><li>Activation participation<span>—</span></li><li>Survey response rate<span>—</span></li></ul></div>
+      <div class="score-card"><h4>Relationship growth</h4><ul><li>New member referrals<span>—</span></li><li>Onboarding completions<span>—</span></li><li>Repeat engagement<span>—</span></li></ul></div>
+      <div class="score-card"><h4>Satisfaction</h4><ul><li>Stakeholder sentiment<span>—</span></li><li>Net promoter signal<span>—</span></li><li>Complaint rate<span>—</span></li></ul></div>
+      <div class="score-card"><h4>Institutional health</h4><ul><li>Renewal confidence<span>—</span></li><li>Leadership alignment<span>—</span></li><li>Partnership longevity<span>—</span></li></ul></div>
+    </div>
+    <p class="case-v2-disclaimer">A proposed structure only — every value above is a placeholder, not a measured result. No actual performance data has been collected, approved, or published for this scorecard.</p>
+    <p class="case-v2-note">Hospitality &amp; engagement funnel</p>
+    <div class="funnel-diagram">
+      <div class="funnel-step"><span>1</span>Awareness</div>
+      <div class="funnel-step"><span>2</span>Attendance</div>
+      <div class="funnel-step"><span>3</span>Engagement</div>
+      <div class="funnel-step"><span>4</span>Relationship</div>
+      <div class="funnel-step"><span>5</span>Advocacy</div>
+    </div>
+    <p class="case-v2-note">Potential future tools</p>
+    <div class="tags"><span>Survey platform integration</span><span>CRM-based tracking</span><span>Shared reporting dashboard</span></div>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Recommended review process</h3>
+    <p>To keep the framework useful beyond this engagement, we proposed a recurring cadence for revisiting it with both institutions.</p>
+    <div class="review-cycle">
+      <div class="review-card"><h4>Quarterly working review</h4><p>Allegacy and Wake Forest working-level contacts check inventory completeness and flag emerging activities or gaps.</p></div>
+      <div class="review-card"><h4>Semiannual leadership review</h4><p>Leadership from both institutions reviews scorecard trends and discusses strategic direction for the partnership.</p></div>
+    </div>
+    <p class="case-v2-disclaimer">This is a recommended cadence for consideration, not a process either institution has formally adopted yet.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Current progress</h3>
+    <p>As of November 30, 2026, the engagement is in active discovery. We've completed an initial round of stakeholder meetings with both Allegacy and Wake Forest contacts, drafted a first version of the partnership activity inventory, and walked stakeholders through an early draft of the proposed measurement framework for feedback.</p>
+    <p class="case-v2-disclaimer">No partnership baseline, approved scorecard, or campaign performance result has been finalized yet.</p>
+  </div>
+
+  <div class="case-v2-section">
+    <h3>Expected business value</h3>
+    <p>If adopted, this framework may help the partnership:</p>
+    <div class="deliverable-list">
+      <p>See partnership activity in one organized place</p>
+      <p>Identify which activities are under-measured</p>
+      <p>Make clearer, more evidence-based investment decisions</p>
+      <p>Align Allegacy and Wake Forest on shared goals</p>
+      <p>Track campaign reach over time</p>
+      <p>Strengthen stakeholder communication</p>
+      <p>Build institutional memory beyond this engagement</p>
+      <p>Support future renewal and planning conversations</p>
+    </div>
+    <p class="case-v2-disclaimer">These are anticipated benefits of adopting the proposed framework, not measured or achieved outcomes.</p>
+  </div>
+
+  <div class="case-v2-section future-slot">
+    <h3>Future results</h3>
+    <p>This section will grow as the engagement progresses and findings are cleared for public, academic sharing. Planned additions include:</p>
+    <div class="deliverable-list muted">
+      <p>Confirmed partnership baselines</p>
+      <p>Approved scorecard results</p>
+      <p>Campaign performance findings</p>
+      <p>Final strategic recommendations</p>
+      <p>Leadership review outcomes</p>
+    </div>
+  </div>
+
+  <p class="case-v2-confidentiality">This engagement is an academic consulting project with Allegacy Federal Credit Union, advised by Wake Forest faculty. No proprietary financial data, member information, or unapproved internal materials are shared here — only what's approved for public, academic use. This is a Wake Forest academic engagement, not Allegacy employment.</p>
+</article></div></main><footer><div class="wrap footer-in"><span>© <span id="year">2026</span> Andrew Nguyen · Built with curiosity</span><span>Winston-Salem, NC · <a href="project-evidence.html">Project evidence ↗</a></span></div></footer><button class="totop" aria-label="Back to top" title="Back to top">↑</button></body></html>
