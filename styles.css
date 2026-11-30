@@ -165,11 +165,11 @@ h3{line-height:1.2}
 .fraud-sim-label{font:500 11px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin:0 0 12px}
 .fraud-sim-readout{display:flex;gap:26px;margin-bottom:12px}
 .fraud-sim-readout strong{display:block;font:600 26px var(--sf);color:var(--n);font-variant-numeric:tabular-nums;line-height:1}
-.fraud-sim-readout span{font-size:11px;color:#68727b;font-family:var(--sm)}
+.fraud-sim-readout span{font-size:11px;color:#4f5c66;font-family:var(--sm)}
 .fraud-sim input[type="range"]{width:100%;appearance:none;height:4px;background:#ddd2bd;border-radius:3px;outline:none;margin:4px 0}
 .fraud-sim input[type="range"]::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:var(--g);border:2px solid #fffdf8;box-shadow:0 1px 4px #0003;cursor:pointer}
 .fraud-sim input[type="range"]::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--g);border:2px solid #fffdf8;box-shadow:0 1px 4px #0003;cursor:pointer;border:none}
-.fraud-sim-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font:500 12px var(--sm);color:#68727b;margin-top:8px}
+.fraud-sim-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font:500 12px var(--sm);color:#4f5c66;margin-top:8px}
 .fraud-sim-foot #fraudVerified{color:#3f6b3f;opacity:0;transition:opacity .2s ease}
 .fraud-sim-foot #fraudVerified.show{opacity:1}
 .fraud-sim-note{font-size:12px;line-height:1.5;color:#5c564c;margin:12px 0 0;font-style:italic;max-width:52ch}
