@@ -8,3 +8,8 @@ __pycache__/
 .venv/
 node_modules/
 .vercel/
+
+# Claude Code design-skill tooling (Impeccable, Taste Skill) — local dev aids, not part of the site
+.claude/
+.agents/
+skills-lock.json
