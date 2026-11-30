@@ -159,4 +159,30 @@
     });
     wrap.addEventListener('mouseleave', () => { portrait.style.transform = 'rotateY(0) rotateX(0)'; });
   }
+
+  /* Fraud card: illustrative trade-off slider, anchored to the one verified
+     result (62.7% captured at 36.5% precision on a 10% review queue). The
+     curve shape is a smooth monotonic fit through that point plus the two
+     trivial endpoints (review 0% -> capture 0%, review 100% -> capture
+     100%); it is not the model's literal output at every slider position. */
+  const fraudSlider = document.querySelector('#fraudSlider');
+  if (fraudSlider) {
+    const captureEl = document.querySelector('#fraudCapture');
+    const precisionEl = document.querySelector('#fraudPrecision');
+    const queueEl = document.querySelector('#fraudQueue');
+    const verifiedEl = document.querySelector('#fraudVerified');
+    const CAPTURE_EXP = Math.log(0.627) / Math.log(0.10);
+    const BASE_RATE = 0.365 / (0.627 / 0.10);
+    const update = () => {
+      const x = Math.max(1, Math.min(100, Number(fraudSlider.value))) / 100;
+      const capture = Math.pow(x, CAPTURE_EXP);
+      const precision = Math.min(0.97, (capture / x) * BASE_RATE);
+      captureEl.textContent = Math.round(capture * 100) + '%';
+      precisionEl.textContent = Math.round(precision * 100) + '%';
+      queueEl.textContent = Math.round(x * 100) + '% of applications reviewed';
+      verifiedEl.classList.toggle('show', Math.abs(x - 0.10) < 0.005);
+    };
+    fraudSlider.addEventListener('input', update);
+    update();
+  }
 })();
