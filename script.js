@@ -160,6 +160,23 @@
     wrap.addEventListener('mouseleave', () => { portrait.style.transform = 'rotateY(0) rotateX(0)'; });
   }
 
+  /* ECG card: switch between the three real reported evaluation scores
+     (official combined, clinical-to-watch holdout, clinical-to-clinical
+     holdout) -- all taken directly from docs/ecg-ai-buildathon.md. */
+  const ecgTabs = document.querySelectorAll('.ecg-tab');
+  if (ecgTabs.length) {
+    const scoreEl = document.querySelector('#ecgScore');
+    const descEl = document.querySelector('#ecgDesc');
+    ecgTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        ecgTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        scoreEl.textContent = tab.getAttribute('data-score');
+        descEl.textContent = tab.getAttribute('data-desc');
+      });
+    });
+  }
+
   /* Fraud card: illustrative trade-off slider, anchored to the one verified
      result (62.7% captured at 36.5% precision on a 10% review queue). The
      curve shape is a smooth monotonic fit through that point plus the two

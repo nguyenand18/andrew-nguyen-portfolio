@@ -152,6 +152,15 @@ h3{line-height:1.2}
 .featured .tags span,.dark .tags span{background:#ffffff17;color:#e4eaf0}
 .p-footer{margin-top:auto;border-top:1px solid #cac7bf;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;font-size:12px;position:relative;z-index:1}
 .featured .p-footer,.dark .p-footer{border-color:#ffffff3a}
+.ecg-compare{position:relative;z-index:1;background:#15263c;border:1px solid #ffffff22;padding:14px 16px;margin:0 0 20px}
+.ecg-compare-label{font:500 11px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--g2);margin:0 0 10px}
+.ecg-compare-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.ecg-tab{background:#ffffff0f;border:1px solid #ffffff22;color:#ccd6df;font:500 11px var(--sm);padding:7px 10px;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
+.ecg-tab:hover{border-color:var(--g2);color:#fff}
+.ecg-tab.active{background:var(--g);border-color:var(--g);color:#1c2939;font-weight:700}
+.ecg-compare-readout{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ecg-compare-readout strong{font:600 32px var(--sf);color:var(--g2);font-variant-numeric:tabular-nums;line-height:1}
+.ecg-compare-readout span{font-size:12px;color:#aeb9c2;line-height:1.5}
 .fraud-sim{position:relative;z-index:1;background:#f7f3ea;border:1px solid var(--line);padding:16px 18px;margin:4px 0 20px}
 .fraud-sim-label{font:500 11px var(--sm);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin:0 0 12px}
 .fraud-sim-readout{display:flex;gap:26px;margin-bottom:12px}
