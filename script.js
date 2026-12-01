@@ -6,11 +6,13 @@
   const menuBtn = document.querySelector('#menu');
   const nav = document.querySelector('#nav');
   const navBackdrop = document.querySelector('#navBackdrop');
+  const mainContent = document.querySelector('#main');
   const closeMenu = () => {
     nav.classList.remove('open');
     menuBtn.setAttribute('aria-expanded', 'false');
     menuBtn.setAttribute('aria-label', 'Open menu');
     if (navBackdrop) navBackdrop.classList.remove('show');
+    if (mainContent) mainContent.inert = false;
   };
   if (menuBtn && nav) {
     menuBtn.addEventListener('click', () => {
@@ -18,6 +20,7 @@
       menuBtn.setAttribute('aria-expanded', String(open));
       menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       if (navBackdrop) navBackdrop.classList.toggle('show', open);
+      if (mainContent) mainContent.inert = open;
     });
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
     if (navBackdrop) navBackdrop.addEventListener('click', closeMenu);
