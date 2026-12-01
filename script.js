@@ -231,8 +231,9 @@
     const descEl = document.querySelector('#ecgDesc');
     ecgTabs.forEach(tab => {
       tab.addEventListener('click', () => {
-        ecgTabs.forEach(t => t.classList.remove('active'));
+        ecgTabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         scoreEl.textContent = tab.getAttribute('data-score');
         descEl.textContent = tab.getAttribute('data-desc');
       });
@@ -275,8 +276,9 @@
     const toyotaDescEl = document.querySelector('#toyotaPhaseDesc');
     toyotaPhases.forEach(btn => {
       btn.addEventListener('click', () => {
-        toyotaPhases.forEach(b => b.classList.remove('selected'));
+        toyotaPhases.forEach(b => { b.classList.remove('selected'); b.setAttribute('aria-selected', 'false'); });
         btn.classList.add('selected');
+        btn.setAttribute('aria-selected', 'true');
         toyotaNameEl.textContent = btn.getAttribute('data-name');
         toyotaStatusEl.textContent = btn.getAttribute('data-status');
         toyotaDescEl.textContent = btn.getAttribute('data-desc');
@@ -299,8 +301,9 @@
   if (allegacyTabs.length && allegacyList) {
     allegacyTabs.forEach(tab => {
       tab.addEventListener('click', () => {
-        allegacyTabs.forEach(t => t.classList.remove('active'));
+        allegacyTabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         allegacyList.innerHTML = '';
         (allegacyCats[tab.getAttribute('data-cat')] || []).forEach(label => {
           const li = document.createElement('li');
