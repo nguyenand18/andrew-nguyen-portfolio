@@ -308,7 +308,7 @@
     });
   }
 
-  /* SQL explorer: switch between three independently written queries and
+  /* SQL explorer: switch between two independently written queries and
      synthetic sample output. Schema and data are a portfolio reconstruction
      (see docs/sql-data-management.md), not the original Linden Bank exam. */
   const sqlQuestions = {
@@ -323,12 +323,6 @@
       sql: "SELECT CASE\n         WHEN amount < 100000 THEN 'Under $100K'\n         WHEN amount < 250000 THEN '$100K–$250K'\n         ELSE '$250K+'\n       END AS loan_band,\n       COUNT(*) AS loan_count\nFROM loan\nGROUP BY loan_band\nORDER BY MIN(amount);",
       rows: [['Under $100K', '58'], ['$100K–$250K', '31'], ['$250K+', '12']],
       cols: ['loan_band', 'loan_count'],
-    },
-    yoy: {
-      q: 'How did product-category revenue change year over year, and which category led each year?',
-      sql: 'WITH yearly AS (\n  SELECT category, year, SUM(revenue) AS revenue\n  FROM sales\n  GROUP BY category, year\n)\nSELECT category, year, revenue,\n       revenue - LAG(revenue) OVER (PARTITION BY category ORDER BY year) AS yoy_change,\n       DENSE_RANK() OVER (PARTITION BY year ORDER BY revenue DESC) AS rank_in_year\nFROM yearly\nORDER BY category, year;',
-      rows: [['Outdoor', '2025', '$412,000', '—', '2'], ['Outdoor', '2026', '$478,000', '+$66,000', '1'], ['Home', '2025', '$390,000', '—', '3'], ['Home', '2026', '$402,000', '+$12,000', '2']],
-      cols: ['category', 'year', 'revenue', 'yoy_change', 'rank_in_year'],
     },
   };
   const sqlTabs = document.querySelectorAll('.sql-explorer .lab-tab');
