@@ -9,12 +9,14 @@
   const closeMenu = () => {
     nav.classList.remove('open');
     menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Open menu');
     if (navBackdrop) navBackdrop.classList.remove('show');
   };
   if (menuBtn && nav) {
     menuBtn.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       if (navBackdrop) navBackdrop.classList.toggle('show', open);
     });
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
