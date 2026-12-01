@@ -19,10 +19,6 @@ The original workbook was not recovered; these findings come from a saved writin
 
 **Takeaway:** A statistically significant difference isn't automatically a practically useful one — 21.6% explained variation means measurable attributes are part of the story, not the whole evaluation. These findings are the team's (Team 14's), not solely my own; I contributed to the analysis and interpretation, not sole authorship of the result.
 
-## Interactive component
-
-The portfolio's statistical-interpretation explorer visualizes both cases conceptually: illustrative BMI–charge slopes by smoking status (not fitted coefficients), and the Combine's significance-vs-explained-variation split (21.6% explained / 78.4% unexplained).
-
 ## Status and limits
 
 Academic coursework. No raw data, regression coefficients, or dataset beyond the reported findings above is published here.

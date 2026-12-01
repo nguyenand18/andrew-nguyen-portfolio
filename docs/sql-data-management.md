@@ -11,7 +11,7 @@ How can relational data about districts, accounts, and loans answer real lending
 
 My BAN 6020 coursework used a relational banking database ("Linden Bank") with district, account, and loan tables, and separate Northgate coursework covered revenue aggregation, CTEs, and window functions. The original exam files and instructor-owned materials are course assessment artifacts and are **not reproduced here**.
 
-The SQL explorer on the portfolio is an **independent portfolio reconstruction**: a simplified schema and new queries I wrote myself, run against synthetic sample data I generated for this demo. It is not the graded assignment, and the sample rows shown are not actual Linden Bank records or results.
+This write-up is an **independent portfolio reconstruction**: a description of the query patterns I wrote myself, not the graded assignment, and not actual Linden Bank records or results.
 
 ## Skills demonstrated
 
@@ -25,6 +25,6 @@ The SQL explorer on the portfolio is an **independent portfolio reconstruction**
 
 ## Status and limits
 
-This is coursework, not a production reporting system or a client engagement. Figures shown in the live demo are synthetic and clearly labeled as such — they illustrate the query pattern, not a real result.
+This is coursework, not a production reporting system or a client engagement.
 
 Portfolio case study: https://andrew-nguyen-portfolio-vercel-1.vercel.app/project-evidence.html#sql

@@ -21,10 +21,6 @@ This is a documented classroom exercise, worked through with AI-assisted analysi
 
 Actual provider demand and handling-cost coefficients were not supplied for this exercise, so the cost structure is symbolic. An illustrative scenario considered 18 truckloads against 20 available dock slots. **No real operating data was used, and no actual cost savings are claimed.**
 
-## Interactive component
-
-The production-planning sandbox on the portfolio lets a visitor adjust standard/narrow/wide production quantities and see profit, resource usage, and feasibility update live against the documented model above, with a reset to the optimal mix.
-
 ## Status and limits
 
 Academic coursework, not a deployed planning tool or client deliverable.
