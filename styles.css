@@ -270,6 +270,10 @@ footer a{color:var(--g2)}
 .subhero h1 em{color:var(--g2)}
 .subhero .label{color:var(--g2)}
 .subhero p:not(.label){color:#dde3e8;max-width:62ch}
+.case-jump{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px 16px;margin-top:24px}
+.case-jump-label{font:500 11px var(--sm);letter-spacing:.06em;text-transform:uppercase;color:#8d98a3}
+.case-jump a{font:600 13px var(--ss);color:var(--g2);border-bottom:1px solid transparent;transition:border-color .2s ease}
+.case-jump a:hover{border-color:var(--g2)}
 .cases{padding:38px 0 72px}
 .case{border-bottom:1px solid var(--line);padding:48px 0;scroll-margin-top:84px}
 .case h2{font-size:clamp(2.2rem,3.4vw,3.3rem);margin:11px 0}
